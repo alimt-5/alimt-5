@@ -90,18 +90,28 @@ Here are a few projects that demonstrate the Android applications and engineerin
 
 ## GitHub Stats
 
-<div align="center">
-  <img
-    height="165"
-    src="https://github-readme-stats.vercel.app/api?username=alimt-5&show_icons=true&hide_border=true&bg_color=00000000&title_color=7AA2F7&text_color=C0CAF5&icon_color=BB9AF7&rank_icon=github"
-    alt="Alireza's GitHub statistics"
-  />
-  <img
-    height="165"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=alimt-5&layout=compact&hide_border=true&bg_color=00000000&title_color=7AA2F7&text_color=C0CAF5"
-    alt="Most used programming languages"
-  />
-</div>
+<p align="center">
+  <a href="https://github.com/alimt-5?tab=repositories">
+    <img
+      src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Falimt-5&query=%24.public_repos&label=Public%20Repositories&style=for-the-badge&logo=github&logoColor=white&color=1f6feb"
+      alt="Public repositories"
+    />
+  </a>
+  <a href="https://github.com/alimt-5">
+    <img
+      src="https://img.shields.io/github/followers/alimt-5?label=Followers&style=for-the-badge&logo=github&logoColor=white&color=8957e5"
+      alt="GitHub followers"
+    />
+  </a>
+  <a href="https://github.com/alimt-5?tab=repositories">
+    <img
+      src="https://img.shields.io/github/stars/alimt-5?affiliations=OWNER%2CCOLLABORATOR&label=Total%20Stars&style=for-the-badge&logo=github&logoColor=white&color=238636"
+      alt="Total repository stars"
+    />
+  </a>
+</p><p align="center">
+  <i>Explore my repositories and contribution history on GitHub.</i>
+</p>
 
 ## Let's Connect
 
